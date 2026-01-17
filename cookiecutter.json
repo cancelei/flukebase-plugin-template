@@ -1,0 +1,12 @@
+{
+    "plugin_name": "flukebase-my-plugin",
+    "module_name": "my_plugin",
+    "display_name": "My Plugin",
+    "description": "A FlukeBase plugin that does something useful",
+    "author": "Your Name",
+    "author_email": "you@example.com",
+    "github_username": "yourusername",
+    "version": "0.1.0",
+    "category": ["ai_provider", "integration", "tool"],
+    "python_version": "3.11"
+}
